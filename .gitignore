@@ -1,0 +1,198 @@
+# ======================
+# Flutter / Dart
+# ======================
+
+# Build outputs
+build/
+/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Dart generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Flutter pub cache
+.pub-cache/
+.pub/
+
+# Flutter coverage
+coverage/
+/coverage/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/.last_build_id
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/debug.keystore
+android/app/release.keystore
+/android/app/debug
+/android/app/profile
+/android/app/release
+**/android/gradlew
+**/android/gradlew.bat
+**/android/gradle-wrapper.jar
+
+# macOS
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/generated_plugins.cmake
+
+# Linux
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+linux/flutter/generated_plugins.cmake
+
+# Web
+lib/generated_plugin_registrant.dart
+
+# ======================
+# Python Backend / venv
+# ======================
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+*.pyo
+
+# Python distribution / packaging
+*.egg-info/
+dist/
+*.egg
+MANIFEST
+*.whl
+
+# pytest / unittest
+.pytest_cache/
+*.coverage
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+
+# ======================
+# Database
+# ======================
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ======================
+# Environment & Secrets
+# ======================
+
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+secrets.json
+config.local.*
+
+# ======================
+# IDE / Editor
+# ======================
+
+# VS Code (uncomment below to ignore .vscode entirely)
+# .vscode/
+.history
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Xcode
+*.xcworkspace/
+xcuserdata/
+*.xcuserstate
+
+# Atom
+.atom/
+
+# Swift Package Manager
+.swiftpm/
+
+# ======================
+# OS Generated
+# ======================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ======================
+# Logs & Temporary Files
+# ======================
+
+*.log
+*.class
+*.tmp
+*.temp
+*.swp
+*.bak
+*.orig
+*.rej
+
+# Migration working dir
+migrate_working_dir/
+
+# Build logs
+.buildlog/
+.build/
+
+# SVN
+.svn/

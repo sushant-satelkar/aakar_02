@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+deepface
+pillow
+python-multipart
+aiosqlite
+tf-keras
